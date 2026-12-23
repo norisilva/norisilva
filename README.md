@@ -24,7 +24,7 @@
 
 ## Olá, eu sou o Nori
 
-Engenheiro de software há mais de 20 anos. Hoje atuo como Chapter Leader em operações críticas do setor financeiro, liderando times e desenhando arquiteturas que precisam funcionar todo dia, em escala, sem margem para improviso.
+Engenheiro de software há mais de 20 anos, especialista em tecnologia e apaixonado por ciência. Hoje lidero times como Chapter Leader e desenho arquiteturas que precisam funcionar todo dia, em escala, sem margem para improviso.
 
 Trabalho de Uberlândia MG. Meus projetos autorais são publicados em português e em inglês. Acredito que engenharia de software e inteligência artificial só geram valor quando unem visão de futuro com execução sólida em produção. É nesse ponto de encontro que eu me coloco.
 
@@ -40,14 +40,14 @@ Estou em TI desde os 13 anos. Comecei como webmaster e voluntário em software l
 **2004** &nbsp; Cofundei o Okmasters.com.br, que virou canal oficial de tecnologia do portal Inteligweb. <br />
 **2004 a 2009** &nbsp; Colunista e moderador no ScriptBrasil, por anos o maior repositório de scripts da América Latina. <br />
 **2008 a 2010** &nbsp; Editor voluntário do DMOZ, o Open Directory Project. <br />
-**Hoje** &nbsp; Chapter Leader no setor financeiro, pesquisa aplicada em IA e mentoria de novos engenheiros.
+**Hoje** &nbsp; Chapter Leader, pesquisa aplicada em IA e mentoria de novos engenheiros.
 
 <br />
 
 ## O que eu faço
 
 **Lidero times que entregam.** <br />
-Chapter Leader em operação crítica. Formo engenheiros, elevo a barra técnica e preparo pessoas para decisões difíceis de arquitetura e negócio. Mentoria e aceleração fazem parte do pacote.
+Formo engenheiros, elevo a barra técnica e preparo pessoas para decisões difíceis de arquitetura e negócio. Mentoria e aceleração fazem parte do pacote.
 
 **Desenho arquitetura que escala sem aprisionar.** <br />
 DevSecOps, componentização, portabilidade e cultura InnerSource. Domain Driven Design e arquitetura evolutiva com regras executáveis, para a arquitetura sobreviver ao time que a criou.
@@ -94,8 +94,8 @@ Padronização de status reports com motor próprio de IA. Menos tempo escrevend
 **[UltimateApex](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
 Telemetria em tempo real e análise preditiva para automobilismo virtual. A edição comunitária open-apex-ai traz os insights e os overlays de acessibilidade.
 
-**HealthyGG** <br />
-Iniciativa voltada para acessibilidade e saúde competitiva no universo dos games.
+**Kalmetra Care** &nbsp;·&nbsp; [Anúncio](https://www.reddit.com/r/F1Game/comments/1ypmtwl/built_a_lightweight_f1_25_telemetry_accessibility/) <br />
+Software gratuito e de código aberto para telemetria, acessibilidade e criação de ferramentas no F1 25. Pilotos virtuais recebem alertas de acessibilidade durante a corrida. Programadores usam a API e os SDKs em Python e TypeScript para criar overlays, bots e ferramentas de liga.
 
 <details>
 <summary><b>Mais de 40 repositórios públicos, organizados por prefixo</b></summary>

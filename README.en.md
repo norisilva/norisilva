@@ -24,7 +24,7 @@
 
 ## Hi, I'm Nori
 
-Software engineer for over 20 years. Today I serve as Chapter Leader in critical operations in the financial sector, leading teams and designing architectures that have to work every single day, at scale, with no room for improvisation.
+Software engineer for over 20 years, technology specialist and passionate about science. Today I lead teams as Chapter Leader and design architectures that have to work every single day, at scale, with no room for improvisation.
 
 I work from Uberlândia MG, Brazil. My personal projects are published in Portuguese and English. I believe software engineering and artificial intelligence only create value when they combine a vision for the future with solid execution in production. That meeting point is where I stand.
 
@@ -40,14 +40,14 @@ I have been in tech since I was 13. I started as a webmaster and volunteer in fr
 **2004** &nbsp; Cofounded Okmasters.com.br, which became the official tech channel of the Inteligweb portal. <br />
 **2004 to 2009** &nbsp; Columnist and moderator at ScriptBrasil, for years the largest script repository in Latin America. <br />
 **2008 to 2010** &nbsp; Volunteer editor at DMOZ, the Open Directory Project. <br />
-**Today** &nbsp; Chapter Leader in the financial sector, applied AI research and mentoring new engineers.
+**Today** &nbsp; Chapter Leader, applied AI research and mentoring new engineers.
 
 <br />
 
 ## What I do
 
 **I lead teams that deliver.** <br />
-Chapter Leader in critical operations. I grow engineers, raise the technical bar and prepare people for hard architecture and business decisions. Mentoring and acceleration come with the package.
+I grow engineers, raise the technical bar and prepare people for hard architecture and business decisions. Mentoring and acceleration come with the package.
 
 **I design architecture that scales without lock in.** <br />
 DevSecOps, componentization, portability and InnerSource culture. Domain Driven Design and evolutionary architecture with executable rules, so the architecture outlives the team that created it.
@@ -94,8 +94,8 @@ Standardized status reports powered by a purpose built AI engine. Less time writ
 **[UltimateApex](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
 Real time telemetry and predictive analysis for virtual motorsport. The open-apex-ai community edition brings the insights and the accessibility overlays.
 
-**HealthyGG** <br />
-Initiative focused on accessibility and competitive health in the gaming world.
+**Kalmetra Care** &nbsp;·&nbsp; [Announcement](https://www.reddit.com/r/F1Game/comments/1ypmtwl/built_a_lightweight_f1_25_telemetry_accessibility/) <br />
+Free and open source software for telemetry, accessibility and tool building in F1 25. Sim racers get accessibility alerts during the race. Developers use the API and the Python and TypeScript SDKs to build overlays, bots and league tools.
 
 <details>
 <summary><b>40+ public repositories, organized by prefix</b></summary>
