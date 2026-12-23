@@ -3,9 +3,9 @@
 <a href="https://github.com/norisilva"><img src="https://img.shields.io/badge/PT--BR-Portugu%C3%AAs-1F2937?style=flat-square" alt="Português" /></a>
 <img src="https://img.shields.io/badge/EN-English-0EA5E9?style=flat-square" alt="English" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0ea5e9&height=200&section=header&text=Nori%20Silva&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Solution%20Architect%20%C2%B7%20Agentic%20Engineering%20%C2%B7%20Distributed%20Systems&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Nori Silva" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0ea5e9&height=200&section=header&text=Nori%20Silva&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Specialist%20%C2%B7%20Agentic%20Teams%20%C2%B7%20Architecture%20and%20Leadership&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Nori Silva" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=620&lines=Measure+first;Architecture+as+executable+guardrails;Humans+in+command+of+autonomous+systems" alt="Measure first. Architecture as executable guardrails. Humans in command of autonomous systems." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=20%2B+years+building+software;Vision+for+the+future%2C+execution+in+production;Agentic+teams+with+a+human+in+command" alt="20+ years building software. Vision for the future, execution in production. Agentic teams with a human in command." />
 
 <p>
   <a href="https://www.linkedin.com/in/norisilva/"><img src="https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -24,45 +24,44 @@
 
 ## Hi, I'm Nori
 
-Software and solution architect. I work from Uberlândia MG, Brazil, with teams at home and abroad.
+Software engineer for over 20 years. Today I serve as Chapter Leader in critical operations in the financial sector, leading teams and designing architectures that have to work every single day, at scale, with no room for improvisation.
 
-I design distributed systems that hold up under real scale, turn architecture into executable rules inside the pipeline and put AI agents to work under governance, always with a human in command.
+I work from Uberlândia MG, Brazil. My personal projects are published in Portuguese and English. I believe software engineering and artificial intelligence only create value when they combine a vision for the future with solid execution in production. That meeting point is where I stand.
 
 I came from astronomy. That is where I learned that opinion is no substitute for measurement. I brought that into software and never let go.
 
-If you lead technology and need someone who delivers architecture with evidence, benchmarks and guardrails instead of slides, you are in the right place.
+If you lead technology and are looking for someone who leads people, decides architecture with evidence and puts AI to work safely, you are in the right place.
 
 <br />
 
-## What I solve
+## What I do
 
-**Scale without surprises.** <br />
-Cell based architectures, CQRS, CDC, lakehouse and event driven microservices. High throughput JVM platforms that keep measuring what matters after they ship.
+**I lead teams that deliver.** <br />
+Chapter Leader in critical operations. I grow engineers, raise the technical bar and prepare people for hard architecture and business decisions. Mentoring and acceleration come with the package.
 
-**AI in engineering, under control.** <br />
-Spec driven agent squads, deterministic quality gates and a full audit trail. The team gains speed and leadership keeps visibility.
+**I design architecture that scales without lock in.** <br />
+DevSecOps, componentization, portability and InnerSource culture. Domain Driven Design and evolutionary architecture with executable rules, so the architecture outlives the team that created it.
 
-**Architecture that defends itself.** <br />
-Executable fitness functions, contracts validated at build time and continuous security observation. Architecture stops being a document and becomes a test that fails when someone drifts.
+**I pick technology for the problem.** <br />
+Java for the robustness of critical transactional systems. Go for the efficiency and concurrency of high performance microservices. Python for accelerating artificial intelligence solutions. Cloud and SecOps as the foundation for all of it.
 
-**Telemetry that turns into decisions.** <br />
-Real time analytics and predictive risk models. Includes assistive software for virtual motorsport, where every meter counts.
-
-<br />
-
-## How I work
-
-**Measure first.** No architecture decision without numbers on the table. Benchmark before opinion.
-
-**Guardrails instead of meetings.** Every rule that matters becomes an automated check. What is not tested does not exist.
-
-**Human in command.** Agents accelerate, people decide. Autonomy with clear limits and named ownership.
+**I put AI into engineering under control.** <br />
+Spec driven agentic teams, deterministic quality gates and a full audit trail. The team gains speed and leadership keeps visibility. Human in command, always.
 
 <br />
 
-## Public proof
+## Applied research
 
-Open source to show the method. Commercial versions evolve in private repositories.
+Alongside corporate operations, I run my own research and development initiatives. I validate AI oriented architectures, agentic engineering teams and the strategic use of low code platforms in real scenarios. What works becomes leverage for the teams I lead and mentor.
+
+**[squad-engine](https://github.com/norisilva/squad-engine)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/squad-engine/) <br />
+Agentic team engine for chat based engineering workflows. Works in any domain.
+
+**[platform-vic-squad-builder](https://github.com/norisilva/platform-vic-squad-builder)** <br />
+Platform to design, assemble and evaluate agentic engineering teams from a specification.
+
+**[kyberloop](https://github.com/norisilva/kyberloop)** <br />
+Manifesto and framework for agentic teams with engineering discipline and a human at the helm.
 
 **[open-agnostic-data-platform](https://github.com/norisilva/open-agnostic-data-platform)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/open-agnostic-data-platform/) <br />
 Reference data platform. Deterministic event processing with CQRS and analytics with CDC and lakehouse, in one design.
@@ -70,20 +69,23 @@ Reference data platform. Deterministic event processing with CQRS and analytics 
 **[demo-arquitetura-evolutiva](https://github.com/norisilva/demo-arquitetura-evolutiva)** <br />
 Java 21 and Spring Boot with ArchUnit fitness functions, API contracts verified at build time and guardrails for AI agents.
 
-**[squad-engine](https://github.com/norisilva/squad-engine)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/squad-engine/) <br />
-Agent squad engine for chat based engineering workflows. Works in any domain.
-
-**[platform-vic-squad-builder](https://github.com/norisilva/platform-vic-squad-builder)** <br />
-Platform to design, assemble and evaluate agentic engineering squads from a specification.
-
-**[kyberloop](https://github.com/norisilva/kyberloop)** <br />
-Manifesto and framework for agent squads with engineering discipline and a human at the helm.
-
 **[tychoscope](https://github.com/norisilva/tychoscope)** <br />
 Nightly architecture and security observer for Python repositories. Findings reach the team already organized.
 
-**[open-apex-ai](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
-Community edition of sim racing telemetry with accessibility overlays.
+<br />
+
+## Products
+
+Research also turns into complete products. The open editions live here. Commercial versions evolve in private repositories.
+
+**[CarePulse Hub](https://github.com/norisilva/community-care-pulse-hub)** <br />
+Standardized status reports powered by a purpose built AI engine. Less time writing, more time deciding.
+
+**[UltimateApex](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
+Real time telemetry and predictive analysis for virtual motorsport. The open-apex-ai community edition brings the insights and the accessibility overlays.
+
+**HealthyGG** <br />
+Initiative focused on accessibility and competitive health in the gaming world.
 
 <details>
 <summary><b>40+ public repositories, organized by prefix</b></summary>
@@ -91,7 +93,7 @@ Community edition of sim racing telemetry with accessibility overlays.
 
 `poc-*` holds proofs of concept and benchmarks, such as [Binary vs JSON on Quarkus](https://github.com/norisilva/poc-bench-binary-vs-json-quarkus-ingress), [microservices with Kafka](https://github.com/norisilva/poc-kafka-invoice-event-producer), [Quarkus with AWS SNS](https://github.com/norisilva/poc-quarkus-renegotiation-sns-event-api) and [Terraform blueprint on AWS](https://github.com/norisilva/poc-terraform-aws-iac-blueprint).
 
-`community-*` holds mentorship, teaching and social impact work, such as [data engineering mentorship](https://github.com/norisilva/community-data-engineering-mentorship), [mainframe to Spring migration](https://github.com/norisilva/community-mainframe-to-spring-migration), [CarePulse Hub](https://github.com/norisilva/community-care-pulse-hub) and [micro HUD for SimHub](https://github.com/norisilva/community-simhub-telemetry-hud).
+`community-*` holds mentorship, teaching and social impact work, such as [data engineering mentorship](https://github.com/norisilva/community-data-engineering-mentorship), [mainframe to Spring migration](https://github.com/norisilva/community-mainframe-to-spring-migration) and [micro HUD for SimHub](https://github.com/norisilva/community-simhub-telemetry-hud).
 
 `study-*` holds [software architecture blueprints](https://github.com/norisilva/study-software-architecture-blueprints), postgraduate research and reference starters.
 
@@ -105,14 +107,15 @@ Community edition of sim racing telemetry with accessibility overlays.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,quarkus,python,kafka,duckdb,aws,terraform,docker,kubernetes&theme=dark&perline=10" alt="Java Spring Quarkus Python Kafka DuckDB AWS Terraform Docker Kubernetes" />
+<img src="https://skillicons.dev/icons?i=java,spring,quarkus,go,python,kafka,aws,terraform,docker,kubernetes&theme=dark&perline=10" alt="Java Spring Quarkus Go Python Kafka AWS Terraform Docker Kubernetes" />
 
 <br /><br />
 
+<img src="https://img.shields.io/badge/DevSecOps-1E293B?style=flat-square&logo=owasp&logoColor=38BDF8" alt="DevSecOps" />
+<img src="https://img.shields.io/badge/Domain_Driven_Design-1E293B?style=flat-square&logo=diagramsdotnet&logoColor=38BDF8" alt="Domain Driven Design" />
 <img src="https://img.shields.io/badge/ArchUnit-1E293B?style=flat-square&logo=checkmarx&logoColor=38BDF8" alt="ArchUnit" />
 <img src="https://img.shields.io/badge/OpenTelemetry-1E293B?style=flat-square&logo=opentelemetry&logoColor=38BDF8" alt="OpenTelemetry" />
-<img src="https://img.shields.io/badge/CQRS-1E293B?style=flat-square&logo=apachekafka&logoColor=38BDF8" alt="CQRS" />
-<img src="https://img.shields.io/badge/CDC_Lakehouse-1E293B?style=flat-square&logo=databricks&logoColor=38BDF8" alt="CDC Lakehouse" />
+<img src="https://img.shields.io/badge/InnerSource-1E293B?style=flat-square&logo=git&logoColor=38BDF8" alt="InnerSource" />
 <img src="https://img.shields.io/badge/MCP-1E293B?style=flat-square&logo=anthropic&logoColor=38BDF8" alt="MCP" />
 
 </div>
@@ -121,7 +124,9 @@ Community edition of sim racing telemetry with accessibility overlays.
 
 ## Let's talk
 
-If your challenge involves scale, data, architecture governance or AI applied to engineering, I want to hear about it. Reach me on LinkedIn.
+Signatory of the Manifesto for Software Craftsmanship. I see technology as a concrete tool to transform businesses, promote inclusion and connect people.
+
+If your challenge involves technical leadership, architecture at scale, growing teams or AI applied to engineering, I want to hear about it. Reach me on LinkedIn.
 
 <div align="center">
 

@@ -3,9 +3,9 @@
 <img src="https://img.shields.io/badge/PT--BR-Portugu%C3%AAs-0EA5E9?style=flat-square" alt="Português" />
 <a href="https://github.com/norisilva/norisilva/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-English-1F2937?style=flat-square" alt="English" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0ea5e9&height=200&section=header&text=Nori%20Silva&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Arquiteto%20de%20Solu%C3%A7%C3%B5es%20%C2%B7%20Engenharia%20Ag%C3%AAntica%20%C2%B7%20Sistemas%20Distribu%C3%ADdos&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Nori Silva" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0ea5e9&height=200&section=header&text=Nori%20Silva&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Specialist%20%C2%B7%20Times%20Ag%C3%AAnticos%20%C2%B7%20Arquitetura%20e%20Lideran%C3%A7a&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Nori Silva" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=620&lines=Medir+primeiro;Arquitetura+como+guardrails+execut%C3%A1veis;Humanos+no+comando+de+sistemas+aut%C3%B4nomos" alt="Medir primeiro. Arquitetura como guardrails executáveis. Humanos no comando de sistemas autônomos." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=640&lines=Mais+de+20+anos+construindo+software;Vis%C3%A3o+de+futuro+com+execu%C3%A7%C3%A3o+em+produ%C3%A7%C3%A3o;Times+ag%C3%AAnticos+com+humano+no+comando" alt="Mais de 20 anos construindo software. Visão de futuro com execução em produção. Times agênticos com humano no comando." />
 
 <p>
   <a href="https://www.linkedin.com/in/norisilva/"><img src="https://img.shields.io/badge/LinkedIn-Vamos_conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -24,45 +24,44 @@
 
 ## Olá, eu sou o Nori
 
-Arquiteto de software e soluções. Trabalho de Uberlândia MG com times do Brasil e de fora.
+Engenheiro de software há mais de 20 anos. Hoje atuo como Chapter Leader em operações críticas do setor financeiro, liderando times e desenhando arquiteturas que precisam funcionar todo dia, em escala, sem margem para improviso.
 
-Desenho sistemas distribuídos que aguentam escala real, transformo arquitetura em regra executável dentro do pipeline e coloco agentes de IA para trabalhar com governança, sempre com um humano no comando.
+Trabalho de Uberlândia MG. Meus projetos autorais são publicados em português e em inglês. Acredito que engenharia de software e inteligência artificial só geram valor quando unem visão de futuro com execução sólida em produção. É nesse ponto de encontro que eu me coloco.
 
 Vim da astronomia. Lá aprendi que opinião não substitui medida. Trouxe isso para o software e nunca mais soltei.
 
-Se você lidera tecnologia e precisa de alguém que entregue arquitetura com evidência, benchmark e guardrail em vez de slide, chegou no lugar certo.
+Se você lidera tecnologia e procura alguém que lidere pessoas, decida arquitetura com evidência e coloque IA para trabalhar com segurança, chegou no lugar certo.
 
 <br />
 
-## O que eu resolvo
+## O que eu faço
 
-**Escala sem susto.** <br />
-Arquiteturas em células, CQRS, CDC, lakehouse e microsserviços orientados a eventos. Plataformas JVM de alto throughput que seguem medindo o que importa depois de ir para produção.
+**Lidero times que entregam.** <br />
+Chapter Leader em operação crítica. Formo engenheiros, elevo a barra técnica e preparo pessoas para decisões difíceis de arquitetura e negócio. Mentoria e aceleração fazem parte do pacote.
 
-**IA na engenharia com controle.** <br />
-Squads de agentes guiados por especificação, quality gates determinísticos e trilha de auditoria completa. O time ganha velocidade e a liderança não perde a visibilidade.
+**Desenho arquitetura que escala sem aprisionar.** <br />
+DevSecOps, componentização, portabilidade e cultura InnerSource. Domain Driven Design e arquitetura evolutiva com regras executáveis, para a arquitetura sobreviver ao time que a criou.
 
-**Arquitetura que se defende sozinha.** <br />
-Fitness functions executáveis, contratos validados no build e observação contínua de segurança. A arquitetura deixa de ser documento e vira teste que falha quando alguém desvia.
+**Escolho a tecnologia pelo problema.** <br />
+Java na robustez de sistemas transacionais críticos. Go na eficiência e concorrência de microsserviços de alta performance. Python na aceleração de soluções de inteligência artificial. Cloud e SecOps como base de tudo.
 
-**Telemetria que vira decisão.** <br />
-Análise em tempo real e modelos preditivos de risco. Inclui software assistivo para automobilismo virtual, onde cada metro conta.
-
-<br />
-
-## Como eu trabalho
-
-**Medir primeiro.** Nenhuma decisão de arquitetura sem número na mesa. Benchmark antes de opinião.
-
-**Guardrail em vez de reunião.** Toda regra importante vira verificação automática. O que não é testado não existe.
-
-**Humano no comando.** Agentes aceleram, pessoas decidem. Autonomia com limite claro e responsabilidade nomeada.
+**Coloco IA na engenharia com controle.** <br />
+Times agênticos guiados por especificação, quality gates determinísticos e trilha de auditoria. O time ganha velocidade e a liderança não perde a visibilidade. Humano no comando, sempre.
 
 <br />
 
-## Provas públicas
+## Pesquisa aplicada
 
-Código aberto para mostrar o método. As versões comerciais evoluem em repositórios privados.
+Em paralelo à operação corporativa, conduzo iniciativas autorais de pesquisa e desenvolvimento. Valido em cenários reais arquiteturas orientadas a IA, times agênticos de engenharia e o uso estratégico de plataformas low code. O que funciona vira alavanca para os times que lidero e mentoro.
+
+**[squad-engine](https://github.com/norisilva/squad-engine)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/squad-engine/) <br />
+Motor de times agênticos para workflows de engenharia via chat. Funciona em qualquer domínio.
+
+**[platform-vic-squad-builder](https://github.com/norisilva/platform-vic-squad-builder)** <br />
+Plataforma para projetar, montar e avaliar times agênticos de engenharia a partir de especificação.
+
+**[kyberloop](https://github.com/norisilva/kyberloop)** <br />
+Manifesto e framework para times agênticos com disciplina de engenharia e humano no leme.
 
 **[open-agnostic-data-platform](https://github.com/norisilva/open-agnostic-data-platform)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/open-agnostic-data-platform/) <br />
 Plataforma de dados de referência. Processamento determinístico de eventos com CQRS e analytics com CDC e lakehouse, no mesmo desenho.
@@ -70,20 +69,23 @@ Plataforma de dados de referência. Processamento determinístico de eventos com
 **[demo-arquitetura-evolutiva](https://github.com/norisilva/demo-arquitetura-evolutiva)** <br />
 Java 21 e Spring Boot com fitness functions em ArchUnit, contratos de API verificados no build e guardrails para agentes de IA.
 
-**[squad-engine](https://github.com/norisilva/squad-engine)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/squad-engine/) <br />
-Motor de squads de agentes para workflows de engenharia via chat. Funciona em qualquer domínio.
-
-**[platform-vic-squad-builder](https://github.com/norisilva/platform-vic-squad-builder)** <br />
-Plataforma para projetar, montar e avaliar squads de engenharia agêntica a partir de especificação.
-
-**[kyberloop](https://github.com/norisilva/kyberloop)** <br />
-Manifesto e framework para squads de agentes com disciplina de engenharia e humano no leme.
-
 **[tychoscope](https://github.com/norisilva/tychoscope)** <br />
 Observador noturno de arquitetura e segurança para repositórios Python. Os achados chegam ao time já organizados.
 
-**[open-apex-ai](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
-Edição comunitária de telemetria para sim racing com overlays de acessibilidade.
+<br />
+
+## Produtos
+
+Da pesquisa também nascem produtos completos. Aqui ficam as edições abertas. As versões comerciais evoluem em repositórios privados.
+
+**[CarePulse Hub](https://github.com/norisilva/community-care-pulse-hub)** <br />
+Padronização de status reports com motor próprio de IA. Menos tempo escrevendo, mais tempo decidindo.
+
+**[UltimateApex](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
+Telemetria em tempo real e análise preditiva para automobilismo virtual. A edição comunitária open-apex-ai traz os insights e os overlays de acessibilidade.
+
+**HealthyGG** <br />
+Iniciativa voltada para acessibilidade e saúde competitiva no universo dos games.
 
 <details>
 <summary><b>Mais de 40 repositórios públicos, organizados por prefixo</b></summary>
@@ -91,7 +93,7 @@ Edição comunitária de telemetria para sim racing com overlays de acessibilida
 
 `poc-*` reúne provas de conceito e benchmarks, como [Binary vs JSON no Quarkus](https://github.com/norisilva/poc-bench-binary-vs-json-quarkus-ingress), [microsserviços com Kafka](https://github.com/norisilva/poc-kafka-invoice-event-producer), [Quarkus com AWS SNS](https://github.com/norisilva/poc-quarkus-renegotiation-sns-event-api) e [blueprint Terraform na AWS](https://github.com/norisilva/poc-terraform-aws-iac-blueprint).
 
-`community-*` reúne mentoria, ensino e impacto social, como [mentoria em engenharia de dados](https://github.com/norisilva/community-data-engineering-mentorship), [migração de mainframe para Spring](https://github.com/norisilva/community-mainframe-to-spring-migration), [CarePulse Hub](https://github.com/norisilva/community-care-pulse-hub) e [micro HUD para SimHub](https://github.com/norisilva/community-simhub-telemetry-hud).
+`community-*` reúne mentoria, ensino e impacto social, como [mentoria em engenharia de dados](https://github.com/norisilva/community-data-engineering-mentorship), [migração de mainframe para Spring](https://github.com/norisilva/community-mainframe-to-spring-migration) e [micro HUD para SimHub](https://github.com/norisilva/community-simhub-telemetry-hud).
 
 `study-*` reúne [blueprints de arquitetura de software](https://github.com/norisilva/study-software-architecture-blueprints), pesquisa de pós graduação e starters de referência.
 
@@ -105,14 +107,15 @@ Edição comunitária de telemetria para sim racing com overlays de acessibilida
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,quarkus,python,kafka,duckdb,aws,terraform,docker,kubernetes&theme=dark&perline=10" alt="Java Spring Quarkus Python Kafka DuckDB AWS Terraform Docker Kubernetes" />
+<img src="https://skillicons.dev/icons?i=java,spring,quarkus,go,python,kafka,aws,terraform,docker,kubernetes&theme=dark&perline=10" alt="Java Spring Quarkus Go Python Kafka AWS Terraform Docker Kubernetes" />
 
 <br /><br />
 
+<img src="https://img.shields.io/badge/DevSecOps-1E293B?style=flat-square&logo=owasp&logoColor=38BDF8" alt="DevSecOps" />
+<img src="https://img.shields.io/badge/Domain_Driven_Design-1E293B?style=flat-square&logo=diagramsdotnet&logoColor=38BDF8" alt="Domain Driven Design" />
 <img src="https://img.shields.io/badge/ArchUnit-1E293B?style=flat-square&logo=checkmarx&logoColor=38BDF8" alt="ArchUnit" />
 <img src="https://img.shields.io/badge/OpenTelemetry-1E293B?style=flat-square&logo=opentelemetry&logoColor=38BDF8" alt="OpenTelemetry" />
-<img src="https://img.shields.io/badge/CQRS-1E293B?style=flat-square&logo=apachekafka&logoColor=38BDF8" alt="CQRS" />
-<img src="https://img.shields.io/badge/CDC_Lakehouse-1E293B?style=flat-square&logo=databricks&logoColor=38BDF8" alt="CDC Lakehouse" />
+<img src="https://img.shields.io/badge/InnerSource-1E293B?style=flat-square&logo=git&logoColor=38BDF8" alt="InnerSource" />
 <img src="https://img.shields.io/badge/MCP-1E293B?style=flat-square&logo=anthropic&logoColor=38BDF8" alt="MCP" />
 
 </div>
@@ -121,7 +124,9 @@ Edição comunitária de telemetria para sim racing com overlays de acessibilida
 
 ## Vamos conversar
 
-Se o seu desafio envolve escala, dados, governança de arquitetura ou IA aplicada à engenharia, eu quero ouvir. Me chame no LinkedIn.
+Signatário do Manifesto for Software Craftsmanship. Encaro a tecnologia como ferramenta concreta para transformar negócios, promover inclusão e conectar pessoas.
+
+Se o seu desafio envolve liderança técnica, arquitetura em escala, formação de times ou IA aplicada à engenharia, eu quero ouvir. Me chame no LinkedIn.
 
 <div align="center">
 
