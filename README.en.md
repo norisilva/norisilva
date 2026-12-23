@@ -117,10 +117,11 @@ Free and open source software for telemetry, accessibility and tool building in 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,quarkus,go,python,kafka,aws,terraform,docker,kubernetes&theme=dark&perline=10" alt="Java Spring Quarkus Go Python Kafka AWS Terraform Docker Kubernetes" />
+<img src="https://skillicons.dev/icons?i=java,spring,go,python,kafka,aws,terraform,docker,kubernetes&theme=dark&perline=10" alt="Java Spring Go Python Kafka AWS Terraform Docker Kubernetes" />
 
 <br /><br />
 
+<img src="https://img.shields.io/badge/Quarkus-1E293B?style=flat-square&logo=quarkus&logoColor=38BDF8" alt="Quarkus" />
 <img src="https://img.shields.io/badge/DevSecOps-1E293B?style=flat-square&logo=owasp&logoColor=38BDF8" alt="DevSecOps" />
 <img src="https://img.shields.io/badge/Domain_Driven_Design-1E293B?style=flat-square&logo=diagramsdotnet&logoColor=38BDF8" alt="Domain Driven Design" />
 <img src="https://img.shields.io/badge/ArchUnit-1E293B?style=flat-square&logo=checkmarx&logoColor=38BDF8" alt="ArchUnit" />
