@@ -65,6 +65,25 @@ Times agênticos guiados por especificação, quality gates determinísticos e t
 
 Em paralelo à operação corporativa, conduzo iniciativas autorais de pesquisa e desenvolvimento. Valido em cenários reais arquiteturas orientadas a IA, times agênticos de engenharia e o uso estratégico de plataformas low code. O que funciona vira alavanca para os times que lidero e mentoro.
 
+### sim-risk-engine
+
+<img src="https://img.shields.io/badge/Em_constru%C3%A7%C3%A3o-F59E0B?style=flat-square" alt="Em construção" /> <img src="https://img.shields.io/badge/C%C3%B3digo_fechado-1F2937?style=flat-square" alt="Código fechado" /> <img src="https://img.shields.io/badge/Monte_Carlo-0EA5E9?style=flat-square" alt="Monte Carlo" /> <img src="https://img.shields.io/badge/IA_aplicada-8B5CF6?style=flat-square" alt="IA aplicada" />
+
+Motor preditivo de risco que trata cada metro de pista como uma decisão. Une física de veículos, comportamento humano e estatística no mesmo paradigma usado em risco de crédito.
+
+Simula milhares de voltas com variação real de reação, fadiga e canal de aviso, e responde com intervalo de confiança quando um alerta precisa disparar para que o piloto freie a tempo. Elipse de atrito, Monte Carlo em dois níveis com números aleatórios comuns e intervalos exatos de Clopper-Pearson. Agentes de IA consomem o motor por um servidor MCP local, sem rede.
+
+**10 mil voltas em menos de 3 segundos** · **28 circuitos reais metro a metro** · **100% offline e determinístico**
+
+Onde se aplica
+- Automobilismo virtual e real, do treino de pilotos à estratégia de corrida
+- Acessibilidade, calibrando avisos por voz e som para pilotos com baixa visão
+- Negócios que decidem sob incerteza, como segurança de frotas, logística, seguros e risco operacional
+
+[Ver no site](https://norisilva.github.io/#projetos)
+
+### Também em pesquisa aberta
+
 **[squad-engine](https://norisilva.github.io/squad-engine/)** &nbsp;·&nbsp; [Código](https://github.com/norisilva/squad-engine) <br />
 Motor de times agênticos para workflows de engenharia via chat. Funciona em qualquer domínio.
 

@@ -65,6 +65,25 @@ Spec driven agentic teams, deterministic quality gates and a full audit trail. T
 
 Alongside corporate operations, I run my own research and development initiatives. I validate AI oriented architectures, agentic engineering teams and the strategic use of low code platforms in real scenarios. What works becomes leverage for the teams I lead and mentor.
 
+### sim-risk-engine
+
+<img src="https://img.shields.io/badge/In_progress-F59E0B?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/Closed_source-1F2937?style=flat-square" alt="Closed source" /> <img src="https://img.shields.io/badge/Monte_Carlo-0EA5E9?style=flat-square" alt="Monte Carlo" /> <img src="https://img.shields.io/badge/Applied_AI-8B5CF6?style=flat-square" alt="Applied AI" />
+
+Predictive risk engine that treats every meter of track as a decision. It brings vehicle physics, human behavior and statistics into the same paradigm used in credit risk.
+
+It simulates thousands of laps with real variation in reaction, fatigue and alert channel, and answers with a confidence interval when an alert must fire so the driver brakes in time. Friction ellipse, two-level Monte Carlo with common random numbers and exact Clopper-Pearson intervals. AI agents consume the engine through a local MCP server, with no network.
+
+**10k laps in under 3 seconds** · **28 real circuits meter by meter** · **Fully offline and deterministic**
+
+Where it applies
+- Virtual and real motorsport, from driver training to race strategy
+- Accessibility, calibrating voice and sound alerts for low vision drivers
+- Businesses that decide under uncertainty, such as fleet safety, logistics, insurance and operational risk
+
+[See it on the site](https://norisilva.github.io/en/#projects)
+
+### Also in open research
+
 **[squad-engine](https://norisilva.github.io/squad-engine/)** &nbsp;·&nbsp; [Source](https://github.com/norisilva/squad-engine) <br />
 Agentic team engine for chat based engineering workflows. Works in any domain.
 
