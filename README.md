@@ -9,10 +9,10 @@
 
 <p>
   <a href="https://www.linkedin.com/in/norisilva/"><img src="https://img.shields.io/badge/LinkedIn-Vamos_conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://norisilva.github.io/"><img src="https://img.shields.io/badge/Site-norisilva.github.io-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site norisilva.github.io" /></a>
 </p>
 
 <p>
-  <a href="https://norisilva.github.io/"><img src="https://img.shields.io/badge/Site-norisilva.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Site" /></a>
   <img src="https://img.shields.io/badge/Uberl%C3%A2ndia_MG-0F172A?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Uberlândia MG" />
   <a href="https://www.youtube.com/@eng.norisilva"><img src="https://img.shields.io/badge/YouTube-0F172A?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
   <a href="https://medium.com/@eng.nori.silva"><img src="https://img.shields.io/badge/Medium-0F172A?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
@@ -29,7 +29,7 @@ Engenheiro de software há mais de 20 anos, especialista em tecnologia e apaixon
 
 Trabalho de Uberlândia MG. Meus projetos autorais são publicados em português e em inglês. Acredito que engenharia de software e inteligência artificial só geram valor quando unem visão de futuro com execução sólida em produção. É nesse ponto de encontro que eu me coloco.
 
-Se você lidera tecnologia e procura alguém que lidere pessoas, decida arquitetura com evidência e coloque IA para trabalhar com segurança, chegou no lugar certo.
+Se você lidera tecnologia e procura alguém que lidere pessoas, decida arquitetura com evidência e coloque IA para trabalhar com segurança, chegou no lugar certo. Trajetória completa, método de trabalho e projetos estão no meu site, [norisilva.github.io](https://norisilva.github.io/).
 
 <br />
 
@@ -146,6 +146,7 @@ Se o seu desafio envolve liderança técnica, arquitetura em escala, formação 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/norisilva/"><img src="https://img.shields.io/badge/LinkedIn-Falar_com_o_Nori-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://norisilva.github.io/"><img src="https://img.shields.io/badge/Site-norisilva.github.io-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site norisilva.github.io" /></a>
 
 </div>
 

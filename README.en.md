@@ -9,10 +9,10 @@
 
 <p>
   <a href="https://www.linkedin.com/in/norisilva/"><img src="https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://norisilva.github.io/en/"><img src="https://img.shields.io/badge/Site-norisilva.github.io-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site norisilva.github.io" /></a>
 </p>
 
 <p>
-  <a href="https://norisilva.github.io/en/"><img src="https://img.shields.io/badge/Site-norisilva.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Site" /></a>
   <img src="https://img.shields.io/badge/Uberl%C3%A2ndia_MG_Brazil-0F172A?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Uberlândia MG Brazil" />
   <a href="https://www.youtube.com/@eng.norisilva"><img src="https://img.shields.io/badge/YouTube-0F172A?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
   <a href="https://medium.com/@eng.nori.silva"><img src="https://img.shields.io/badge/Medium-0F172A?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
@@ -29,7 +29,7 @@ Software engineer for over 20 years, technology specialist and passionate about 
 
 I work from Uberlândia MG, Brazil. My personal projects are published in Portuguese and English. I believe software engineering and artificial intelligence only create value when they combine a vision for the future with solid execution in production. That meeting point is where I stand.
 
-If you lead technology and are looking for someone who leads people, decides architecture with evidence and puts AI to work safely, you are in the right place.
+If you lead technology and are looking for someone who leads people, decides architecture with evidence and puts AI to work safely, you are in the right place. My full career, working method and projects are on my site, [norisilva.github.io](https://norisilva.github.io/en/).
 
 <br />
 
@@ -146,6 +146,7 @@ If your challenge involves technical leadership, architecture at scale, growing 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/norisilva/"><img src="https://img.shields.io/badge/LinkedIn-Talk_to_Nori-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://norisilva.github.io/en/"><img src="https://img.shields.io/badge/Site-norisilva.github.io-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site norisilva.github.io" /></a>
 
 </div>
 
