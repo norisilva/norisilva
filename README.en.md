@@ -83,6 +83,26 @@ Where it applies
 - Real and virtual motorsport engineering, from driver training to race strategy
 - Businesses that depend on movement and risk, such as logistics, fleets and insurance
 
+<details>
+<summary><b>See real engine results</b></summary>
+<br />
+
+Computed by the engine itself with a generic open wheel reference car and fixed seed 20261221. Same input, same result.
+
+| Circuit | Length | Lap | Top speed | Braking zones |
+|---|--:|--:|--:|--:|
+| Interlagos | 4,294 m | 71.16 s | 327 km/h | 7 |
+| Monza | 5,798 m | 80.82 s | 330 km/h | 8 |
+| Monaco | 3,337 m | 73.01 s | 303 km/h | 15 |
+| Spa | 7,007 m | 105.02 s | 333 km/h | 11 |
+| Suzuka | 5,809 m | 89.96 s | 328 km/h | 13 |
+
+At Interlagos the longest braking of the lap takes the car from 327 to 105 km/h in 146 m into S do Senna, and 15.4% of the lap distance is spent braking. Over 10k laps simulated in 143 ms with an experienced driver profile, late braking into S do Senna came out at 0.28%, with a 95% interval from 0.19% to 0.40%.
+
+Quasi-static model under active development. Numbers change as calibration advances.
+
+</details>
+
 [See it on the site](https://norisilva.github.io/en/#projects)
 
 <br clear="right" />

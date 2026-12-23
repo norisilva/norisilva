@@ -83,6 +83,26 @@ Onde se aplica
 - Engenharia de automobilismo real e virtual, do treino de pilotos à estratégia de corrida
 - Negócios que dependem de movimento e risco, como logística, frotas e seguros
 
+<details>
+<summary><b>Ver resultados reais do motor</b></summary>
+<br />
+
+Calculados pelo próprio motor com um carro de referência open wheel genérico e semente fixa 20261221. Mesma entrada, mesmo resultado.
+
+| Circuito | Extensão | Volta | Velocidade máxima | Zonas de frenagem |
+|---|--:|--:|--:|--:|
+| Interlagos | 4.294 m | 71,16 s | 327 km/h | 7 |
+| Monza | 5.798 m | 80,82 s | 330 km/h | 8 |
+| Mônaco | 3.337 m | 73,01 s | 303 km/h | 15 |
+| Spa | 7.007 m | 105,02 s | 333 km/h | 11 |
+| Suzuka | 5.809 m | 89,96 s | 328 km/h | 13 |
+
+Em Interlagos, a maior frenagem da volta leva o carro de 327 para 105 km/h em 146 m até o S do Senna, e 15,4% da distância da volta é percorrida em frenagem. Em 10 mil voltas simuladas em 143 ms com perfil de piloto experiente, a frenagem tardia no S do Senna ficou em 0,28%, com intervalo de 95% entre 0,19% e 0,40%.
+
+Modelo quase estático em evolução. Os números mudam conforme a calibração avança.
+
+</details>
+
 [Ver no site](https://norisilva.github.io/#projetos)
 
 <br clear="right" />
