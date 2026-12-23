@@ -12,6 +12,7 @@
 </p>
 
 <p>
+  <a href="https://norisilva.github.io/en/"><img src="https://img.shields.io/badge/Site-norisilva.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Site" /></a>
   <img src="https://img.shields.io/badge/Uberl%C3%A2ndia_MG_Brazil-0F172A?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Uberlândia MG Brazil" />
   <a href="https://www.youtube.com/@eng.norisilva"><img src="https://img.shields.io/badge/YouTube-0F172A?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
   <a href="https://medium.com/@eng.nori.silva"><img src="https://img.shields.io/badge/Medium-0F172A?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
@@ -94,8 +95,11 @@ Standardized status reports powered by a purpose built AI engine. Less time writ
 **[UltimateApex](https://norisilva.github.io/open-apex-ai/)** &nbsp;·&nbsp; [Source](https://github.com/norisilva/open-apex-ai) <br />
 Real time telemetry and predictive analysis for virtual motorsport. The open-apex-ai community edition brings the insights and the accessibility overlays.
 
-**[Kalmetra Care](https://norisilva.github.io/kalmetra/)** <br />
+**[Kalmetra](https://norisilva.github.io/kalmetra/)** <br />
 Free and open source software for telemetry, accessibility and tool building in F1 25. Sim racers get accessibility alerts during the race. Developers use the API and the Python and TypeScript SDKs to build overlays, bots and league tools.
+
+**Kalmetra Care** <br />
+Game independent API for gamer health and accessibility, ready to be consumed by many tools.
 
 <details>
 <summary><b>40+ public repositories, organized by prefix</b></summary>
