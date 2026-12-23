@@ -69,18 +69,23 @@ Em paralelo à operação corporativa, conduzo iniciativas autorais de pesquisa 
 
 <img src="https://img.shields.io/badge/Em_constru%C3%A7%C3%A3o-F59E0B?style=flat-square" alt="Em construção" /> <img src="https://img.shields.io/badge/C%C3%B3digo_fechado-1F2937?style=flat-square" alt="Código fechado" /> <img src="https://img.shields.io/badge/Monte_Carlo-0EA5E9?style=flat-square" alt="Monte Carlo" /> <img src="https://img.shields.io/badge/IA_aplicada-8B5CF6?style=flat-square" alt="IA aplicada" />
 
-Motor preditivo de risco que trata cada metro de pista como uma decisão. Une física de veículos, comportamento humano e estatística no mesmo paradigma usado em risco de crédito.
+<img align="right" width="220" src="https://norisilva.github.io/assets/speed-interlagos.svg" alt="Interlagos colorido pela velocidade simulada pelo motor em cada metro" />
 
-Simula milhares de voltas com variação real de reação, fadiga e canal de aviso, e responde com intervalo de confiança quando um alerta precisa disparar para que o piloto freie a tempo. Elipse de atrito, Monte Carlo em dois níveis com números aleatórios comuns e intervalos exatos de Clopper-Pearson. Agentes de IA consomem o motor por um servidor MCP local, sem rede.
+Motor matemático que calcula, metro a metro, como um veículo deve percorrer uma pista. Trajetória, ápices, aceleração, frenagem e desníveis viram números que podem ser medidos, comparados e previstos.
 
-**10 mil voltas em menos de 3 segundos** · **28 circuitos reais metro a metro** · **100% offline e determinístico**
+Combina física de veículos com simulação probabilística para prever movimentos e medir o risco de cada decisão, sempre com intervalo de confiança e resultado reproduzível. Roda em Linux, Windows e container, com modos cliente e servidor e perfis de uso. Agentes de IA consomem o motor por um servidor MCP.
+
+**10 mil voltas em menos de 3 segundos** · **28 circuitos reais metro a metro** · **9 equações catalogadas**
 
 Onde se aplica
-- Automobilismo virtual e real, do treino de pilotos à estratégia de corrida
-- Acessibilidade, calibrando avisos por voz e som para pilotos com baixa visão
-- Negócios que decidem sob incerteza, como segurança de frotas, logística, seguros e risco operacional
+- Projeto de pistas reais e virtuais, do traçado às zonas de frenagem
+- Desenvolvimento de jogos e simuladores com física consistente
+- Engenharia de automobilismo real e virtual, do treino de pilotos à estratégia de corrida
+- Negócios que dependem de movimento e risco, como logística, frotas e seguros
 
 [Ver no site](https://norisilva.github.io/#projetos)
+
+<br clear="right" />
 
 ### Também em pesquisa aberta
 

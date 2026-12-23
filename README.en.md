@@ -69,18 +69,23 @@ Alongside corporate operations, I run my own research and development initiative
 
 <img src="https://img.shields.io/badge/In_progress-F59E0B?style=flat-square" alt="In progress" /> <img src="https://img.shields.io/badge/Closed_source-1F2937?style=flat-square" alt="Closed source" /> <img src="https://img.shields.io/badge/Monte_Carlo-0EA5E9?style=flat-square" alt="Monte Carlo" /> <img src="https://img.shields.io/badge/Applied_AI-8B5CF6?style=flat-square" alt="Applied AI" />
 
-Predictive risk engine that treats every meter of track as a decision. It brings vehicle physics, human behavior and statistics into the same paradigm used in credit risk.
+<img align="right" width="220" src="https://norisilva.github.io/assets/speed-interlagos.svg" alt="Interlagos colored by the speed the engine simulated at every meter" />
 
-It simulates thousands of laps with real variation in reaction, fatigue and alert channel, and answers with a confidence interval when an alert must fire so the driver brakes in time. Friction ellipse, two-level Monte Carlo with common random numbers and exact Clopper-Pearson intervals. AI agents consume the engine through a local MCP server, with no network.
+Mathematical engine that computes, meter by meter, how a vehicle should drive a track. Racing line, apexes, acceleration, braking and elevation become numbers that can be measured, compared and predicted.
 
-**10k laps in under 3 seconds** · **28 real circuits meter by meter** · **Fully offline and deterministic**
+It combines vehicle physics with probabilistic simulation to predict movement and measure the risk of every decision, always with a confidence interval and reproducible results. It runs on Linux, Windows and containers, with client and server modes and usage profiles. AI agents consume the engine through an MCP server.
+
+**10k laps in under 3 seconds** · **28 real circuits meter by meter** · **9 cataloged equations**
 
 Where it applies
-- Virtual and real motorsport, from driver training to race strategy
-- Accessibility, calibrating voice and sound alerts for low vision drivers
-- Businesses that decide under uncertainty, such as fleet safety, logistics, insurance and operational risk
+- Design of real and virtual tracks, from layout to braking zones
+- Game and simulator development with consistent physics
+- Real and virtual motorsport engineering, from driver training to race strategy
+- Businesses that depend on movement and risk, such as logistics, fleets and insurance
 
 [See it on the site](https://norisilva.github.io/en/#projects)
+
+<br clear="right" />
 
 ### Also in open research
 
