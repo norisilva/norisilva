@@ -99,8 +99,6 @@ Calculados pelo próprio motor com um carro de referência open wheel genérico 
 
 Em Interlagos, a maior frenagem da volta leva o carro de 327 para 105 km/h em 146 m até o S do Senna, e 15,4% da distância da volta é percorrida em frenagem. Em 10 mil voltas simuladas em 143 ms com perfil de piloto experiente, a frenagem tardia no S do Senna ficou em 0,28%, com intervalo de 95% entre 0,19% e 0,40%.
 
-Modelo quase estático em evolução. Os números mudam conforme a calibração avança.
-
 </details>
 
 [Ver no site](https://norisilva.github.io/#projetos)

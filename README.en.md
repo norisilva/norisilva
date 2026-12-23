@@ -99,8 +99,6 @@ Computed by the engine itself with a generic open wheel reference car and fixed 
 
 At Interlagos the longest braking of the lap takes the car from 327 to 105 km/h in 146 m into S do Senna, and 15.4% of the lap distance is spent braking. Over 10k laps simulated in 143 ms with an experienced driver profile, late braking into S do Senna came out at 0.28%, with a 95% interval from 0.19% to 0.40%.
 
-Quasi-static model under active development. Numbers change as calibration advances.
-
 </details>
 
 [See it on the site](https://norisilva.github.io/en/#projects)
