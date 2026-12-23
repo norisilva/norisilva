@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0ea5e9&height=180&section=header&text=Nori%20Silva&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Principal%20Software%20%26%20Solution%20Architect%20%7C%20Agentic%20Engineering%20%26%20Distributed%20Systems&descSize=16&descAlignY=62" width="100%" alt="Nori Silva Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:0ea5e9&height=180&section=header&text=Nori%20Silva&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Solution%20Architect%20%7C%20Agentic%20Engineering%20%7C%20Distributed%20Systems&descSize=16&descAlignY=62" width="100%" alt="Nori Silva Header" />
 
 <p>
   <img src="https://img.shields.io/badge/Solution_Architecture-0F172A?style=for-the-badge&logo=diagramsdotnet&logoColor=38BDF8" alt="Solution Architecture" />
