@@ -28,9 +28,19 @@ Software engineer for over 20 years. Today I serve as Chapter Leader in critical
 
 I work from Uberlândia MG, Brazil. My personal projects are published in Portuguese and English. I believe software engineering and artificial intelligence only create value when they combine a vision for the future with solid execution in production. That meeting point is where I stand.
 
-I came from astronomy. That is where I learned that opinion is no substitute for measurement. I brought that into software and never let go.
-
 If you lead technology and are looking for someone who leads people, decides architecture with evidence and puts AI to work safely, you are in the right place.
+
+<br />
+
+## Where I come from
+
+I have been in tech since I was 13. I started as a webmaster and volunteer in free software and in communities that taught technology to people just getting started. Building and teaching in community is still part of who I am.
+
+**2003** &nbsp; Founded MrDesigners.com, a community to teach web and grow new talent. <br />
+**2004** &nbsp; Cofounded Okmasters.com.br, which became the official tech channel of the Inteligweb portal. <br />
+**2004 to 2009** &nbsp; Columnist and moderator at ScriptBrasil, for years the largest script repository in Latin America. <br />
+**2008 to 2010** &nbsp; Volunteer editor at DMOZ, the Open Directory Project. <br />
+**Today** &nbsp; Chapter Leader in the financial sector, applied AI research and mentoring new engineers.
 
 <br />
 

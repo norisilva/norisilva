@@ -28,9 +28,19 @@ Engenheiro de software há mais de 20 anos. Hoje atuo como Chapter Leader em ope
 
 Trabalho de Uberlândia MG. Meus projetos autorais são publicados em português e em inglês. Acredito que engenharia de software e inteligência artificial só geram valor quando unem visão de futuro com execução sólida em produção. É nesse ponto de encontro que eu me coloco.
 
-Vim da astronomia. Lá aprendi que opinião não substitui medida. Trouxe isso para o software e nunca mais soltei.
-
 Se você lidera tecnologia e procura alguém que lidere pessoas, decida arquitetura com evidência e coloque IA para trabalhar com segurança, chegou no lugar certo.
+
+<br />
+
+## De onde eu vim
+
+Estou em TI desde os 13 anos. Comecei como webmaster e voluntário em software livre e em comunidades que ensinavam tecnologia para quem estava começando. Construir e ensinar em comunidade continua sendo parte de quem eu sou.
+
+**2003** &nbsp; Fundei o MrDesigners.com, comunidade para ensinar web e formar novos talentos. <br />
+**2004** &nbsp; Cofundei o Okmasters.com.br, que virou canal oficial de tecnologia do portal Inteligweb. <br />
+**2004 a 2009** &nbsp; Colunista e moderador no ScriptBrasil, por anos o maior repositório de scripts da América Latina. <br />
+**2008 a 2010** &nbsp; Editor voluntário do DMOZ, o Open Directory Project. <br />
+**Hoje** &nbsp; Chapter Leader no setor financeiro, pesquisa aplicada em IA e mentoria de novos engenheiros.
 
 <br />
 
