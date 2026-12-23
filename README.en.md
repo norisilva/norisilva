@@ -94,7 +94,7 @@ Standardized status reports powered by a purpose built AI engine. Less time writ
 **[UltimateApex](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
 Real time telemetry and predictive analysis for virtual motorsport. The open-apex-ai community edition brings the insights and the accessibility overlays.
 
-**Kalmetra Care** &nbsp;·&nbsp; [Announcement](https://www.reddit.com/r/F1Game/comments/1ypmtwl/built_a_lightweight_f1_25_telemetry_accessibility/) <br />
+**Kalmetra Care** <br />
 Free and open source software for telemetry, accessibility and tool building in F1 25. Sim racers get accessibility alerts during the race. Developers use the API and the Python and TypeScript SDKs to build overlays, bots and league tools.
 
 <details>
