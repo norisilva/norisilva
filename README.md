@@ -64,16 +64,16 @@ Times agênticos guiados por especificação, quality gates determinísticos e t
 
 Em paralelo à operação corporativa, conduzo iniciativas autorais de pesquisa e desenvolvimento. Valido em cenários reais arquiteturas orientadas a IA, times agênticos de engenharia e o uso estratégico de plataformas low code. O que funciona vira alavanca para os times que lidero e mentoro.
 
-**[squad-engine](https://github.com/norisilva/squad-engine)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/squad-engine/) <br />
+**[squad-engine](https://norisilva.github.io/squad-engine/)** &nbsp;·&nbsp; [Código](https://github.com/norisilva/squad-engine) <br />
 Motor de times agênticos para workflows de engenharia via chat. Funciona em qualquer domínio.
 
-**[platform-vic-squad-builder](https://github.com/norisilva/platform-vic-squad-builder)** <br />
+**[platform-vic-squad-builder](https://norisilva.github.io/platform-vic-squad-builder/)** &nbsp;·&nbsp; [Código](https://github.com/norisilva/platform-vic-squad-builder) <br />
 Plataforma para projetar, montar e avaliar times agênticos de engenharia a partir de especificação.
 
 **[kyberloop](https://github.com/norisilva/kyberloop)** <br />
 Manifesto e framework para times agênticos com disciplina de engenharia e humano no leme.
 
-**[open-agnostic-data-platform](https://github.com/norisilva/open-agnostic-data-platform)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/open-agnostic-data-platform/) <br />
+**[open-agnostic-data-platform](https://norisilva.github.io/open-agnostic-data-platform/)** &nbsp;·&nbsp; [Código](https://github.com/norisilva/open-agnostic-data-platform) <br />
 Plataforma de dados de referência. Processamento determinístico de eventos com CQRS e analytics com CDC e lakehouse, no mesmo desenho.
 
 **[demo-arquitetura-evolutiva](https://github.com/norisilva/demo-arquitetura-evolutiva)** <br />
@@ -91,10 +91,10 @@ Da pesquisa também nascem produtos completos. Aqui ficam as edições abertas. 
 **[CarePulse Hub](https://github.com/norisilva/community-care-pulse-hub)** <br />
 Padronização de status reports com motor próprio de IA. Menos tempo escrevendo, mais tempo decidindo.
 
-**[UltimateApex](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
+**[UltimateApex](https://norisilva.github.io/open-apex-ai/)** &nbsp;·&nbsp; [Código](https://github.com/norisilva/open-apex-ai) <br />
 Telemetria em tempo real e análise preditiva para automobilismo virtual. A edição comunitária open-apex-ai traz os insights e os overlays de acessibilidade.
 
-**Kalmetra Care** <br />
+**[Kalmetra Care](https://norisilva.github.io/kalmetra/)** <br />
 Software gratuito e de código aberto para telemetria, acessibilidade e criação de ferramentas no F1 25. Pilotos virtuais recebem alertas de acessibilidade durante a corrida. Programadores usam a API e os SDKs em Python e TypeScript para criar overlays, bots e ferramentas de liga.
 
 <details>

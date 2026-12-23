@@ -64,16 +64,16 @@ Spec driven agentic teams, deterministic quality gates and a full audit trail. T
 
 Alongside corporate operations, I run my own research and development initiatives. I validate AI oriented architectures, agentic engineering teams and the strategic use of low code platforms in real scenarios. What works becomes leverage for the teams I lead and mentor.
 
-**[squad-engine](https://github.com/norisilva/squad-engine)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/squad-engine/) <br />
+**[squad-engine](https://norisilva.github.io/squad-engine/)** &nbsp;·&nbsp; [Source](https://github.com/norisilva/squad-engine) <br />
 Agentic team engine for chat based engineering workflows. Works in any domain.
 
-**[platform-vic-squad-builder](https://github.com/norisilva/platform-vic-squad-builder)** <br />
+**[platform-vic-squad-builder](https://norisilva.github.io/platform-vic-squad-builder/)** &nbsp;·&nbsp; [Source](https://github.com/norisilva/platform-vic-squad-builder) <br />
 Platform to design, assemble and evaluate agentic engineering teams from a specification.
 
 **[kyberloop](https://github.com/norisilva/kyberloop)** <br />
 Manifesto and framework for agentic teams with engineering discipline and a human at the helm.
 
-**[open-agnostic-data-platform](https://github.com/norisilva/open-agnostic-data-platform)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/open-agnostic-data-platform/) <br />
+**[open-agnostic-data-platform](https://norisilva.github.io/open-agnostic-data-platform/)** &nbsp;·&nbsp; [Source](https://github.com/norisilva/open-agnostic-data-platform) <br />
 Reference data platform. Deterministic event processing with CQRS and analytics with CDC and lakehouse, in one design.
 
 **[demo-arquitetura-evolutiva](https://github.com/norisilva/demo-arquitetura-evolutiva)** <br />
@@ -91,10 +91,10 @@ Research also turns into complete products. The open editions live here. Commerc
 **[CarePulse Hub](https://github.com/norisilva/community-care-pulse-hub)** <br />
 Standardized status reports powered by a purpose built AI engine. Less time writing, more time deciding.
 
-**[UltimateApex](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
+**[UltimateApex](https://norisilva.github.io/open-apex-ai/)** &nbsp;·&nbsp; [Source](https://github.com/norisilva/open-apex-ai) <br />
 Real time telemetry and predictive analysis for virtual motorsport. The open-apex-ai community edition brings the insights and the accessibility overlays.
 
-**Kalmetra Care** <br />
+**[Kalmetra Care](https://norisilva.github.io/kalmetra/)** <br />
 Free and open source software for telemetry, accessibility and tool building in F1 25. Sim racers get accessibility alerts during the race. Developers use the API and the Python and TypeScript SDKs to build overlays, bots and league tools.
 
 <details>
