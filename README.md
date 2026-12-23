@@ -8,16 +8,11 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=620&lines=Medir+primeiro;Arquitetura+como+guardrails+execut%C3%A1veis;Humanos+no+comando+de+sistemas+aut%C3%B4nomos" alt="Medir primeiro. Arquitetura como guardrails executáveis. Humanos no comando de sistemas autônomos." />
 
 <p>
-  <img src="https://img.shields.io/badge/Uberl%C3%A2ndia_MG-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Uberlândia MG" />
-  <img src="https://img.shields.io/badge/Arquiteto_de_Solu%C3%A7%C3%B5es-0F172A?style=for-the-badge&logo=diagramsdotnet&logoColor=38BDF8" alt="Arquiteto de Soluções" />
-  <img src="https://img.shields.io/badge/Engenharia_Ag%C3%AAntica-0F172A?style=for-the-badge&logo=anthropic&logoColor=38BDF8" alt="Engenharia Agêntica" />
+  <a href="https://www.linkedin.com/in/norisilva/"><img src="https://img.shields.io/badge/LinkedIn-Vamos_conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/norisilva/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
-
-<p>
+  <img src="https://img.shields.io/badge/Uberl%C3%A2ndia_MG-0F172A?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Uberlândia MG" />
   <a href="https://www.youtube.com/@eng.norisilva"><img src="https://img.shields.io/badge/YouTube-0F172A?style=flat-square&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
   <a href="https://medium.com/@eng.nori.silva"><img src="https://img.shields.io/badge/Medium-0F172A?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://www.hackerrank.com/profile/engnorisilva"><img src="https://img.shields.io/badge/HackerRank-0F172A?style=flat-square&logo=hackerrank&logoColor=00EA64" alt="HackerRank" /></a>
@@ -27,147 +22,86 @@
 
 <br />
 
-## Perfil
+## Olá, eu sou o Nori
 
-<table>
-  <tr>
-    <td width="160"><b>Função</b></td>
-    <td>Arquiteto de Software e Soluções</td>
-  </tr>
-  <tr>
-    <td><b>Base</b></td>
-    <td>Uberlândia MG, Brasil</td>
-  </tr>
-  <tr>
-    <td><b>Escopo</b></td>
-    <td>Sistemas distribuídos de alta escala, arquitetura evolutiva, engenharia agêntica governada, telemetria preditiva aplicada</td>
-  </tr>
-  <tr>
-    <td><b>Método</b></td>
-    <td>Medir primeiro. Codificar a arquitetura como guardrails executáveis. Manter humanos no comando de sistemas autônomos.</td>
-  </tr>
-  <tr>
-    <td><b>Formação</b></td>
-    <td>Astronomia. Rigor observacional aplicado a software.</td>
-  </tr>
-  <tr>
-    <td><b>Contato</b></td>
-    <td><a href="https://www.linkedin.com/in/norisilva/">linkedin.com/in/norisilva</a></td>
-  </tr>
-</table>
+Arquiteto de software e soluções. Trabalho de Uberlândia MG com times do Brasil e de fora.
 
-Este perfil é a vitrine pública. Aqui ficam arquiteturas de referência, frameworks de governança, benchmarks e edições comunitárias. Suítes comerciais, motores de simulação e ferramentas de compliance corporativo evoluem em repositórios privados.
+Desenho sistemas distribuídos que aguentam escala real, transformo arquitetura em regra executável dentro do pipeline e coloco agentes de IA para trabalhar com governança, sempre com um humano no comando.
+
+Vim da astronomia. Lá aprendi que opinião não substitui medida. Trouxe isso para o software e nunca mais soltei.
+
+Se você lidera tecnologia e precisa de alguém que entregue arquitetura com evidência, benchmark e guardrail em vez de slide, chegou no lugar certo.
 
 <br />
 
-## Áreas de Atuação
+## O que eu resolvo
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Engenharia Agêntica</h3>
-      Workflows determinísticos, quality gates, squads de agentes guiados por especificação e auditabilidade completa com supervisão humana.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Sistemas Distribuídos e Dados</h3>
-      Arquiteturas baseadas em células, CQRS, pipelines CDC e lakehouse, microsserviços orientados a eventos e sistemas JVM de alto throughput.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Arquitetura Evolutiva</h3>
-      Fitness functions executáveis, validação de contratos, observação contínua de segurança e governança sem drift.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Telemetria e Acessibilidade</h3>
-      Análise de telemetria em tempo real, modelagem preditiva de risco e software assistivo para automobilismo virtual.
-    </td>
-  </tr>
-</table>
+**Escala sem susto.** <br />
+Arquiteturas em células, CQRS, CDC, lakehouse e microsserviços orientados a eventos. Plataformas JVM de alto throughput que seguem medindo o que importa depois de ir para produção.
+
+**IA na engenharia com controle.** <br />
+Squads de agentes guiados por especificação, quality gates determinísticos e trilha de auditoria completa. O time ganha velocidade e a liderança não perde a visibilidade.
+
+**Arquitetura que se defende sozinha.** <br />
+Fitness functions executáveis, contratos validados no build e observação contínua de segurança. A arquitetura deixa de ser documento e vira teste que falha quando alguém desvia.
+
+**Telemetria que vira decisão.** <br />
+Análise em tempo real e modelos preditivos de risco. Inclui software assistivo para automobilismo virtual, onde cada metro conta.
 
 <br />
 
-## Projetos em Destaque
+## Como eu trabalho
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/norisilva/open-agnostic-data-platform">open-agnostic-data-platform</a></h3>
-      <img src="https://img.shields.io/badge/Plataforma_de_Dados-0EA5E9?style=flat-square" alt="Plataforma de Dados" />
-      <p>Plataforma de referência baseada em células. Processamento determinístico de eventos com CQRS combinado a analytics probabilístico com CDC e lakehouse.</p>
-      <a href="https://norisilva.github.io/open-agnostic-data-platform/"><b>Docs</b></a> &nbsp;·&nbsp; <a href="https://github.com/norisilva/open-agnostic-data-platform"><b>Código</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/norisilva/demo-arquitetura-evolutiva">demo-arquitetura-evolutiva</a></h3>
-      <img src="https://img.shields.io/badge/Arquitetura_Evolutiva-0EA5E9?style=flat-square" alt="Arquitetura Evolutiva" />
-      <p>Referência em Java 21 e Spring Boot com fitness functions em ArchUnit, verificação de contratos de API e guardrails para agentes de IA.</p>
-      <a href="https://github.com/norisilva/demo-arquitetura-evolutiva"><b>Código</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/norisilva/squad-engine">squad-engine</a></h3>
-      <img src="https://img.shields.io/badge/Engenharia_Ag%C3%AAntica-8B5CF6?style=flat-square" alt="Engenharia Agêntica" />
-      <p>Motor de squads agênticos agnóstico de domínio para workflows de engenharia via chat. Extensões de governança corporativa evoluem no privado.</p>
-      <a href="https://norisilva.github.io/squad-engine/"><b>Docs</b></a> &nbsp;·&nbsp; <a href="https://github.com/norisilva/squad-engine"><b>Código</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/norisilva/platform-vic-squad-builder">platform-vic-squad-builder</a></h3>
-      <img src="https://img.shields.io/badge/F%C3%A1brica_Ag%C3%AAntica-8B5CF6?style=flat-square" alt="Fábrica Agêntica" />
-      <p>Plataforma para projetar, montar e avaliar squads de engenharia agêntica guiados por especificação.</p>
-      <a href="https://github.com/norisilva/platform-vic-squad-builder"><b>Código</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/norisilva/kyberloop">kyberloop</a></h3>
-      <img src="https://img.shields.io/badge/Manifesto_de_Engenharia-8B5CF6?style=flat-square" alt="Manifesto de Engenharia" />
-      <p>Framework e manifesto para squads agênticos disciplinados. Engenharia com um humano no leme.</p>
-      <a href="https://github.com/norisilva/kyberloop"><b>Código</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/norisilva/tychoscope">tychoscope</a></h3>
-      <img src="https://img.shields.io/badge/Governan%C3%A7a_Cont%C3%ADnua-10B981?style=flat-square" alt="Governança Contínua" />
-      <p>Observador noturno de arquitetura e segurança para repositórios Python com ciclo estruturado de achados para o time.</p>
-      <a href="https://github.com/norisilva/tychoscope"><b>Código</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/norisilva/open-apex-ai">open-apex-ai</a></h3>
-      <img src="https://img.shields.io/badge/Telemetria_e_Acessibilidade-F59E0B?style=flat-square" alt="Telemetria e Acessibilidade" />
-      <p>Edição comunitária aberta com insights de telemetria para sim racing e overlays de acessibilidade. A plataforma comercial evolui no privado.</p>
-      <a href="https://norisilva.github.io/open-apex-ai/"><b>Site</b></a> &nbsp;·&nbsp; <a href="https://github.com/norisilva/open-apex-ai"><b>Código</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/norisilva?tab=repositories">Todos os repositórios</a></h3>
-      <img src="https://img.shields.io/badge/40%2B_repos_p%C3%BAblicos-1F2937?style=flat-square" alt="40+ repos públicos" />
-      <p>Provas de conceito, benchmarks, material de mentoria e estudos de arquitetura organizados por prefixo.</p>
-      <a href="https://github.com/norisilva?tab=repositories"><b>Explorar</b></a>
-    </td>
-  </tr>
-</table>
+**Medir primeiro.** Nenhuma decisão de arquitetura sem número na mesa. Benchmark antes de opinião.
+
+**Guardrail em vez de reunião.** Toda regra importante vira verificação automática. O que não é testado não existe.
+
+**Humano no comando.** Agentes aceleram, pessoas decidem. Autonomia com limite claro e responsabilidade nomeada.
 
 <br />
 
-## Mapa de Repositórios
+## Provas públicas
 
-| Prefixo | Propósito | Exemplos |
-|---|---|---|
-| **Destaques** | Arquiteturas de referência, plataformas de governança, edições comunitárias | Projetos em Destaque acima |
-| **`poc-*`** | Provas de conceito aplicadas e benchmarks | [Binary vs JSON Quarkus](https://github.com/norisilva/poc-bench-binary-vs-json-quarkus-ingress) · [Kafka Event Driven](https://github.com/norisilva/poc-kafka-invoice-event-producer) · [Quarkus AWS SNS](https://github.com/norisilva/poc-quarkus-renegotiation-sns-event-api) · [Terraform AWS IaC](https://github.com/norisilva/poc-terraform-aws-iac-blueprint) |
-| **`community-*`** | Mentoria, ensino e impacto social | [Mentoria em Engenharia de Dados](https://github.com/norisilva/community-data-engineering-mentorship) · [Mainframe para Spring](https://github.com/norisilva/community-mainframe-to-spring-migration) · [CarePulse Hub](https://github.com/norisilva/community-care-pulse-hub) · [SimHub Micro HUD](https://github.com/norisilva/community-simhub-telemetry-hud) |
-| **`study-*`** | Blueprints de arquitetura, pesquisa de pós graduação, starters de referência | [Software Architecture Blueprints](https://github.com/norisilva/study-software-architecture-blueprints) |
+Código aberto para mostrar o método. As versões comerciais evoluem em repositórios privados.
+
+**[open-agnostic-data-platform](https://github.com/norisilva/open-agnostic-data-platform)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/open-agnostic-data-platform/) <br />
+Plataforma de dados de referência. Processamento determinístico de eventos com CQRS e analytics com CDC e lakehouse, no mesmo desenho.
+
+**[demo-arquitetura-evolutiva](https://github.com/norisilva/demo-arquitetura-evolutiva)** <br />
+Java 21 e Spring Boot com fitness functions em ArchUnit, contratos de API verificados no build e guardrails para agentes de IA.
+
+**[squad-engine](https://github.com/norisilva/squad-engine)** &nbsp;·&nbsp; [Docs](https://norisilva.github.io/squad-engine/) <br />
+Motor de squads de agentes para workflows de engenharia via chat. Funciona em qualquer domínio.
+
+**[platform-vic-squad-builder](https://github.com/norisilva/platform-vic-squad-builder)** <br />
+Plataforma para projetar, montar e avaliar squads de engenharia agêntica a partir de especificação.
+
+**[kyberloop](https://github.com/norisilva/kyberloop)** <br />
+Manifesto e framework para squads de agentes com disciplina de engenharia e humano no leme.
+
+**[tychoscope](https://github.com/norisilva/tychoscope)** <br />
+Observador noturno de arquitetura e segurança para repositórios Python. Os achados chegam ao time já organizados.
+
+**[open-apex-ai](https://github.com/norisilva/open-apex-ai)** &nbsp;·&nbsp; [Site](https://norisilva.github.io/open-apex-ai/) <br />
+Edição comunitária de telemetria para sim racing com overlays de acessibilidade.
+
+<details>
+<summary><b>Mais de 40 repositórios públicos, organizados por prefixo</b></summary>
+<br />
+
+`poc-*` reúne provas de conceito e benchmarks, como [Binary vs JSON no Quarkus](https://github.com/norisilva/poc-bench-binary-vs-json-quarkus-ingress), [microsserviços com Kafka](https://github.com/norisilva/poc-kafka-invoice-event-producer), [Quarkus com AWS SNS](https://github.com/norisilva/poc-quarkus-renegotiation-sns-event-api) e [blueprint Terraform na AWS](https://github.com/norisilva/poc-terraform-aws-iac-blueprint).
+
+`community-*` reúne mentoria, ensino e impacto social, como [mentoria em engenharia de dados](https://github.com/norisilva/community-data-engineering-mentorship), [migração de mainframe para Spring](https://github.com/norisilva/community-mainframe-to-spring-migration), [CarePulse Hub](https://github.com/norisilva/community-care-pulse-hub) e [micro HUD para SimHub](https://github.com/norisilva/community-simhub-telemetry-hud).
+
+`study-*` reúne [blueprints de arquitetura de software](https://github.com/norisilva/study-software-architecture-blueprints), pesquisa de pós graduação e starters de referência.
+
+[Ver todos os repositórios](https://github.com/norisilva?tab=repositories)
+
+</details>
 
 <br />
 
-## P&D Privado
-
-Motores comerciais de acessibilidade e de risco preditivo para automobilismo virtual, middleware sync async de baixa latência e plugins corporativos de code gate são desenvolvidos em repositórios privados. Os projetos públicos acima são suas contrapartes abertas e a prova do rigor de engenharia.
-
-<br />
-
-## Stack Principal
+## Stack
 
 <div align="center">
 
@@ -185,8 +119,14 @@ Motores comerciais de acessibilidade e de risco preditivo para automobilismo vir
 
 <br />
 
+## Vamos conversar
+
+Se o seu desafio envolve escala, dados, governança de arquitetura ou IA aplicada à engenharia, eu quero ouvir. Me chame no LinkedIn.
+
 <div align="center">
-  <sub>Sistemas construídos com rigor observacional, contratos mensuráveis e responsabilidade clara.</sub>
+
+<a href="https://www.linkedin.com/in/norisilva/"><img src="https://img.shields.io/badge/LinkedIn-Falar_com_o_Nori-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1f2937,100:0d1117&height=110&section=footer" width="100%" alt="" />
