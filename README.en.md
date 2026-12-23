@@ -75,7 +75,7 @@ Mathematical engine that computes, meter by meter, how a vehicle should drive a 
 
 It combines vehicle physics with probabilistic simulation to predict movement and measure the risk of every decision, always with a confidence interval and reproducible results. It runs on Linux, Windows and containers, with client and server modes and usage profiles. AI agents consume the engine through an MCP server.
 
-**10k laps in under 3 seconds** · **28 real circuits meter by meter** · **9 cataloged equations**
+**10k laps simulated in 143 ms** · **28 real circuits meter by meter** · **9 cataloged equations**
 
 Where it applies
 - Design of real and virtual tracks, from layout to braking zones

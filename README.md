@@ -75,7 +75,7 @@ Motor matemático que calcula, metro a metro, como um veículo deve percorrer um
 
 Combina física de veículos com simulação probabilística para prever movimentos e medir o risco de cada decisão, sempre com intervalo de confiança e resultado reproduzível. Roda em Linux, Windows e container, com modos cliente e servidor e perfis de uso. Agentes de IA consomem o motor por um servidor MCP.
 
-**10 mil voltas em menos de 3 segundos** · **28 circuitos reais metro a metro** · **9 equações catalogadas**
+**10 mil voltas simuladas em 143 ms** · **28 circuitos reais metro a metro** · **9 equações catalogadas**
 
 Onde se aplica
 - Projeto de pistas reais e virtuais, do traçado às zonas de frenagem
