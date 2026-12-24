@@ -29,7 +29,6 @@ Engenheiro de software há mais de 20 anos, especialista em tecnologia e apaixon
 
 Trabalho de Uberlândia MG. Meus projetos autorais são publicados em português e em inglês. Acredito que engenharia de software e inteligência artificial só geram valor quando unem visão de futuro com execução sólida em produção. É nesse ponto de encontro que eu me coloco.
 
-Se você lidera tecnologia e procura alguém que lidere pessoas, decida arquitetura com evidência e coloque IA para trabalhar com segurança, chegou no lugar certo. Trajetória completa, método de trabalho e projetos estão no meu site, [norisilva.github.io](https://norisilva.github.io/).
 
 <br />
 
