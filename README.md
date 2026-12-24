@@ -30,8 +30,6 @@ Engenheiro de software há mais de 20 anos, especialista em tecnologia e apaixon
 Trabalho de Uberlândia MG. Meus projetos autorais são publicados em português e em inglês. Acredito que engenharia de software e inteligência artificial só geram valor quando unem visão de futuro com execução sólida em produção. É nesse ponto de encontro que eu me coloco.
 
 
-<br />
-
 ## De onde eu vim
 
 Estou em TI desde os 13 anos. Comecei como webmaster e voluntário em software livre e em comunidades que ensinavam tecnologia para quem estava começando. Construir e ensinar em comunidade continua sendo parte de quem eu sou.
