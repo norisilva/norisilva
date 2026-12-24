@@ -29,7 +29,6 @@ Software engineer for over 20 years, technology specialist and passionate about 
 
 I work from Uberlândia MG, Brazil. My personal projects are published in Portuguese and English. I believe software engineering and artificial intelligence only create value when they combine a vision for the future with solid execution in production. That meeting point is where I stand.
 
-If you lead technology and are looking for someone who leads people, decides architecture with evidence and puts AI to work safely, you are in the right place. My full career, working method and projects are on my site, [norisilva.github.io](https://norisilva.github.io/en/).
 
 <br />
 
